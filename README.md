@@ -77,5 +77,5 @@ public/images/               # Project screenshots, photos, certificates
 
 - Add or edit a project in `app/data/projects.js`; pinned projects are sorted first.
 - To reuse the contact form, replace the Web3Forms `access_key` in `app/components/ContactPage.jsx` with your own.
-- The `drizzle-orm` and `@libsql/client` packages are listed in `package.json` for future database-backed features; the current site is fully static.
+- The `drizzle-orm` and `@libsql/client` packages are listed in `package.json` but are not used by the site yet.
 - Older static exports are kept in the repository root (`8.3/`, `out*.zip`) for reference.
